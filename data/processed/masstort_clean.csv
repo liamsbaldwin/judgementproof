@@ -1,0 +1,25 @@
+debtor,parent_or_affiliate,year_filed,liability_type,vehicle_amount_usd_b,mechanism,texas_two_step,notes
+A.H. Robins,American Home Products,1985,Dalkon Shield IUD,2.475,524g_predecessor_trust,no,Early mass-tort trust (Breland/Dalkon Shield Claimants Trust); cited in LoPucki-era debate
+Johns-Manville,Manville Corp,1982,Asbestos,2.5,524g_trust,no,Original mass-tort channeling trust; template for 524(g)
+Dow Corning,Dow / Corning JV,1995,Silicone breast implants,3.2,settlement_trust,no,Filed amid breast-implant litigation; plan confirmed 2004
+Piper Aircraft,Piper,1991,Aviation product liability,0.05,settlement_trust,no,General-aviation product liability
+Eagle-Picher,Eagle-Picher,1991,Asbestos + lead paint,0.7,524g_trust,no,Multiple mass-tort exposures
+Owens Corning,Owens Corning,2000,Asbestos,3.4,524g_trust,no,See asbestos roster
+PG&E,PG&E Corp,2019,Wildfire (inverse condemnation),13.5,settlement_trust,no,Fire Victim Trust; largest mass-tort settlement vehicle to date
+Purdue Pharma,Sackler family entities,2019,Opioids,7.4,settlement_trust,no,Plan confirmed 2025 after Harrington v. Purdue (2024) struck nonconsensual third-party releases
+Imerys Talc America,Imerys SA,2019,Talc/asbestos,0.862,524g_trust,no,J&J talc supplier; trust funded 2024
+Insys Therapeutics,Insys,2019,Opioids,0.225,settlement_trust,no,Subsys fentanyl spray maker
+Mallinckrodt,Mallinckrodt plc,2020,Opioids,1.7,settlement_trust,no,Opioid trust; second Ch.11 filed 2023
+Boy Scouts of America,BSA,2020,Child sexual abuse,2.46,settlement_trust,no,~82000 survivor claimants
+USA Gymnastics,USAG,2018,Sexual abuse (Nassar),0.38,settlement_trust,no,Olympic-movement abuse claims
+Cyprus Mines,Imerys/Cyprus,2021,Talc/asbestos,0.13,524g_trust,no,Co-funds Imerys talc trust
+LTL Management,Johnson & Johnson,2021,Talc (ovarian/meso),,divisional_merger_524g,yes,"LTL 1.0 dismissed 2023 (3d Cir., bad faith); refiled and dismissed again"
+LTL Management (refile),Johnson & Johnson,2023,Talc,,divisional_merger_524g,yes,LTL 2.0 dismissed 2023; J&J later pursued prepackaged Red River vehicle
+Aearo Technologies,3M,2022,Combat Arms earplugs,,divisional_merger,yes,Dismissed 2022 (not in financial distress); 3M settled ~$6B in MDL
+Endo International,Endo,2022,Opioids,0.4,settlement_trust,no,Personal-injury trust component
+Bestwall LLC,Georgia-Pacific (Koch),2017,Asbestos,,divisional_merger_524g,yes,First modern Texas Two-Step; W.D.N.C.
+DBMP LLC,Saint-Gobain (CertainTeed),2020,Asbestos,,divisional_merger_524g,yes,W.D.N.C.
+Aldrich Pump LLC,Trane Technologies,2020,Asbestos,,divisional_merger_524g,yes,W.D.N.C.
+Murray Boiler LLC,Trane Technologies,2020,Asbestos,,divisional_merger_524g,yes,W.D.N.C.
+Paddock Enterprises,Owens-Illinois (O-I Glass),2020,Asbestos,0.61,524g_trust,no,Subsidiary isolation of legacy asbestos
+DBMP/Red River (J&J talc 3.0),Johnson & Johnson,2024,Talc,8.0,prepackaged_524g,partial,Prepackaged plan vehicle; rejected by court 2025

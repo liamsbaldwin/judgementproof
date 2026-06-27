@@ -1,0 +1,9 @@
+debtor,parent_or_affiliate,year_filed,liability_type,vehicle_amount_usd_b,mechanism,texas_two_step,notes
+LTL Management,Johnson & Johnson,2021,Talc (ovarian/meso),,divisional_merger_524g,yes,"LTL 1.0 dismissed 2023 (3d Cir., bad faith); refiled and dismissed again"
+LTL Management (refile),Johnson & Johnson,2023,Talc,,divisional_merger_524g,yes,LTL 2.0 dismissed 2023; J&J later pursued prepackaged Red River vehicle
+Aearo Technologies,3M,2022,Combat Arms earplugs,,divisional_merger,yes,Dismissed 2022 (not in financial distress); 3M settled ~$6B in MDL
+Bestwall LLC,Georgia-Pacific (Koch),2017,Asbestos,,divisional_merger_524g,yes,First modern Texas Two-Step; W.D.N.C.
+DBMP LLC,Saint-Gobain (CertainTeed),2020,Asbestos,,divisional_merger_524g,yes,W.D.N.C.
+Aldrich Pump LLC,Trane Technologies,2020,Asbestos,,divisional_merger_524g,yes,W.D.N.C.
+Murray Boiler LLC,Trane Technologies,2020,Asbestos,,divisional_merger_524g,yes,W.D.N.C.
+DBMP/Red River (J&J talc 3.0),Johnson & Johnson,2024,Talc,8.0,prepackaged_524g,partial,Prepackaged plan vehicle; rejected by court 2025

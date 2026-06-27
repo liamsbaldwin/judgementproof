@@ -1,0 +1,6 @@
+metric,period,value,unit,source,notes
+median_asset_to_liability_ratio,1981-1995,1.67-1.85,ratio,white_1998,"Median A/L ratio of large public firms stayed in a stable band; no downward (judgment-proofing) trend"
+large_firm_assets_per_dollar_liability_1995,1995,1.74,ratio,white_1998,"Large firms held ~174% assets per dollar of liabilities in 1995"
+secured_debt_share_of_median_assets,1995,0.01,fraction,white_1998,"Secured debt was ~1% of median firm assets => little evidence of secured-debt judgment proofing"
+liability_insurance_prevalence,1981-1995,high,qualitative,white_1998,"Most large firms carried liability insurance, contradicting the judgment-proofing-by-asset-shielding story"
+conclusion,1998,fictional,qualitative,white_1998,"White concludes LoPucki's judgment-proofing trend is empirically 'fictional' for the broad firm population"

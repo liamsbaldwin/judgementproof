@@ -1,0 +1,3 @@
+year,metric,value,unit,source,notes
+2025,nonfinancial_business_debt,22.2,usd_trillion,fed_z1_2026Q1_release,"Fed Z.1 Financial Accounts, total nonfinancial business debt, Q4 2025"
+2025,nonfinancial_business_debt_growth_q4,2.4,pct_saar,fed_z1_2026Q1_release,"Q4 2025 seasonally-adjusted annualized growth rate of domestic nonfinancial business debt"

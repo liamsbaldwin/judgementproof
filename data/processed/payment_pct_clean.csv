@@ -1,0 +1,11 @@
+trust,year,payment_pct,meso_scheduled_value_usd,source_type,notes
+Johns-Manville,1988,100.0,,trust_history,Opened paying ~100% of scheduled value in first year
+Johns-Manville,1990,10.0,,trust_history,Reduced to ~10% after flood of claims; payments paused twice
+Johns-Manville,2001,5.0,,trust_history,Payment percentage cut to ~5%
+Johns-Manville,2008,7.5,,trust_history,Brief upward revision
+Johns-Manville,2026,5.1,,wikimesothelioma,Current payment percentage
+Owens Corning / Fibreboard,2026,4.7,,secondary,Current payment percentage
+Babcock & Wilcox,2026,4.7,90000.0,wikimesothelioma,Current 4.7%; meso scheduled value $90k => ~$4230 realized
+Median (26 largest trusts),2010,25.0,,rand_mg1104,RAND: median payment percentage across 26 largest trusts ~25% as of 2010
+Range across trusts (low),2010,1.1,,rand_mg1104,Lowest reported payment percentages ~1.1%
+Range across trusts (high),2010,100.0,,rand_mg1104,Some trusts at 100% for specific diseases

@@ -1,0 +1,39 @@
+company,ch11_filing_year,trust_year,total_funding_usd_b,current_payment_pct,amount_confidence,notes,years_filing_to_trust
+Johns-Manville,1982,1988,2.5,5.1,med,"Template trust; Ch.11 1982, trust operational 1988; paused payments twice; initial 100% scheduled value now ~5%",6
+UNR Industries,1982,1989,0.2,,low,Early asbestos trust,7
+Amatex,1982,1992,0.05,,low,Small early trust,10
+Forty-Eight Insulations,1985,1991,0.05,,low,Insulation manufacturer,6
+Standard Insulations,1986,1992,0.02,,low,Small trust,6
+Raytech (Raymark),1989,2001,0.4,,low,Friction products; protracted case,12
+National Gypsum (NGC),1990,1993,0.4,,low,Building products,3
+Celotex / Carey Canada,1990,1998,1.2,,med,Roofing and insulation,8
+H.K. Porter,1991,1998,0.15,,low,Industrial products,7
+Eagle-Picher,1991,1996,0.7,,med,Industrial / machinery,5
+Keene (Keene Creditors Trust),1993,1996,0.5,,low,Insulation,3
+Fuller-Austin,1998,1998,0.2,,low,Insulation contractor,0
+Babcock & Wilcox,2000,2006,1.845,4.7,high,Naval/industrial boilers; WikiMesothelioma initial funding $1.845B,6
+Owens Corning / Fibreboard,2000,2006,3.4,4.7,high,Building products; one of the largest trusts,6
+Armstrong World Industries,2000,2006,2.0,,high,Flooring/building products,6
+Pittsburgh Corning,2000,2016,3.5,,med,Unibestos pipe insulation; long-delayed plan,16
+Burns & Roe,2000,2009,0.1,,low,Engineering firm,9
+G-I Holdings (GAF / Building Materials),2001,2009,0.78,,med,Roofing materials,8
+USG Corporation,2001,2006,3.95,,high,US Gypsum; one of the largest trusts,5
+W.R. Grace,2001,2014,3.0,,med,Construction chemicals/insulation; emerged 2014,13
+Federal-Mogul / T&N,2001,2008,2.4,,high,Auto parts / gaskets,7
+Kaiser Aluminum,2002,2006,1.1,,med,Aluminum products,4
+DII Industries (Halliburton; Harbison-Walker/Dresser),2002,2005,2.5,,high,Refractories/construction,3
+North American Refractories (NARCO; Honeywell),2002,2007,1.1,,med,Refractory products,5
+AC&S,2002,2008,0.3,,low,Insulation contractor,6
+Combustion Engineering,2003,2006,1.2,,high,Boilers (ABB unit),3
+Western Asbestos / Western MacArthur,2002,2004,2.0,,med,Distributor; settlement trust,2
+Congoleum,2003,2010,0.1,,low,Flooring,7
+Flintkote,2004,2015,0.6,,med,Building products,11
+Quigley (Pfizer),2004,2013,0.5,,med,Refractory products; Pfizer subsidiary,9
+ASARCO,2005,2009,0.75,,med,Mining/smelting; asbestos subaccount,4
+Thorpe Insulation,2007,2013,0.15,,low,Insulation contractor,6
+Plant Insulation,2009,2014,0.2,,low,Insulation contractor,5
+Leslie Controls,2010,2010,0.08,,low,Valve manufacturer,0
+Bondex / Specialty Products (RPM),2010,2019,0.8,,med,Joint compound,9
+Garlock / Coltec (EnPro),2010,2017,0.48,,med,Gaskets; contested estimation litigation,7
+Yarway,2013,2015,0.33,,low,Valves/steam traps,2
+Imerys Talc / Cyprus Mines,2019,2024,0.86,,high,Talc supplier to J&J; trust funded Jan 2024,5

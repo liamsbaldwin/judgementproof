@@ -1,0 +1,24 @@
+{
+  "n_asbestos_trusts": 38,
+  "total_asbestos_trust_funding_usd_b": 40.4,
+  "first_trust_year": 1988,
+  "median_years_filing_to_trust": 6.0,
+  "n_modern_masstort_cases": 24,
+  "n_texas_two_step": 8,
+  "modern_settlement_total_usd_b": 48.0,
+  "manville_payment_pct_first": 100.0,
+  "manville_payment_pct_latest": 5.1,
+  "cumulative_trust_funding_usd_b": 40.4,
+  "jp_events_by_decade": {
+    "1980": 4,
+    "1990": 12,
+    "2000": 16,
+    "2010": 17,
+    "2020": 13
+  },
+  "current_payment_pct_examples": {
+    "Johns-Manville": 5.1,
+    "Owens Corning / Fibreboard": 4.7,
+    "Babcock & Wilcox": 4.7
+  }
+}
